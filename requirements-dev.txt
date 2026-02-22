@@ -1,0 +1,26 @@
+# Development Requirements for PC/Mac
+# These allow you to run/test MicroPython code on your computer
+
+# MicroPython stubs for IDE autocomplete and type checking
+micropython-rp2-pico-stubs>=1.20.0
+
+# Alternative: Generic MicroPython stubs
+# micropython-stubs>=1.20.0
+
+# File transfer and communication tools
+adafruit-ampy>=1.1.0
+rshell>=0.0.31
+
+# Serial communication
+pyserial>=3.5
+
+# Optional: For algorithm testing and visualization
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Optional: For code quality
+pylint>=2.17.0
+black>=23.0.0
+
+# Optional: For testing
+pytest>=7.4.0

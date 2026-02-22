@@ -1,0 +1,92 @@
+# MicroMouse Requirements
+# This project runs on MicroPython for Raspberry Pi Pico
+
+# ==============================================================================
+# IMPORTANT: This code CANNOT run on regular Python!
+# ==============================================================================
+# This project uses MicroPython-specific modules (machine, utime) that only
+# exist on the Raspberry Pi Pico hardware.
+#
+# If you see "ModuleNotFoundError: No module named 'machine'", it means you're
+# trying to run this on your PC/Mac with regular Python, which won't work.
+#
+# To run this code:
+# 1. Flash MicroPython firmware to your Raspberry Pi Pico
+# 2. Use Thonny IDE to upload and run code on the Pico
+# 3. The code runs ON THE PICO, not on your computer
+#
+# For PC/Mac development tools, see requirements-dev.txt
+
+# ==============================================================================
+# MicroPython Firmware (Required on Raspberry Pi Pico)
+# ==============================================================================
+# Download: https://micropython.org/download/rp2-pico/
+# Version: MicroPython v1.22+ for Raspberry Pi Pico
+#
+# Installation:
+# 1. Download the .uf2 file
+# 2. Hold BOOTSEL button on Pico while connecting USB
+# 3. Drag .uf2 file to RPI-RP2 drive
+# 4. Pico will reboot with MicroPython installed
+
+# ==============================================================================
+# Built-in MicroPython Libraries (Already included in firmware)
+# ==============================================================================
+# These are NOT pip packages - they're built into MicroPython firmware:
+# - machine      (Hardware access: Pin, PWM, I2C, etc.)
+# - utime        (Time functions: sleep_ms, ticks_ms, etc.)
+# - math         (Mathematical functions)
+
+# ==============================================================================
+# Hardware Drivers (Included in this project)
+# ==============================================================================
+# All drivers are in /drivers directory (no pip install needed):
+# - motor.py          - TB6612FNG motor driver with encoder support
+# - mpu6050.py        - MPU6050 gyroscope/accelerometer driver
+# - ir_sensor.py      - IR proximity sensor driver
+# - button.py         - Button input handler
+# - ping.py           - HC-SR04 ultrasonic sensor driver (legacy)
+# - buzzer.py         - Buzzer driver (optional)
+
+# ==============================================================================
+# Hardware Requirements
+# ==============================================================================
+# - Raspberry Pi Pico (RP2040)
+# - TB6612FNG Motor Driver
+# - 2x N20 Encoded DC Motors
+# - MPU6050 Gyroscope/Accelerometer (I2C)
+# - 3x IR Proximity Sensors
+# - 2x Push Buttons
+# - 2x LEDs
+# - Power supply (battery pack)
+
+# ==============================================================================
+# Installation Instructions
+# ==============================================================================
+# 1. Flash MicroPython firmware to Raspberry Pi Pico
+#    - Download .uf2 file from micropython.org
+#    - Hold BOOTSEL button while connecting Pico to PC
+#    - Copy .uf2 file to RPI-RP2 drive
+#
+# 2. Install Thonny IDE on your computer
+#    - Download from thonny.org
+#    - Select "MicroPython (Raspberry Pi Pico)" as interpreter
+#
+# 3. Upload project files to Pico
+#    - Connect Pico via USB
+#    - Upload all .py files and folders to Pico
+#    - Rename _main.py to main.py for auto-start
+#
+# 4. Configure hardware pins in config/pins.py
+#    - Verify pin assignments match your wiring
+#
+# 5. Calibrate hardware
+#    - Follow instructions in HARDWARE_SETUP.md
+
+# ==============================================================================
+# Notes
+# ==============================================================================
+# - This project does NOT use pip packages on the Pico
+# - All dependencies are pure MicroPython code included in the repository
+# - The Pico has limited RAM (264KB) - avoid importing large libraries
+# - Use Thonny for easy file management and debugging
