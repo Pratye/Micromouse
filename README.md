@@ -231,3 +231,4 @@ See [HARDWARE_SETUP.md](HARDWARE_SETUP.md) for detailed troubleshooting.
 ---
 
 **Good luck with your micromouse competition!** 🤖🏁# Micromouse
+# Micromouse
